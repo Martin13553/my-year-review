@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#141414">
+  <title>На одной волне — ваши итоги 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="На главную"><span class="brand-mark">✳</span><span>на одной<br><b>волне</b></span></a>
+    <nav aria-label="Разделы"><a href="#numbers">В цифрах</a><a href="#rhythm">Ваш ритм</a><a href="#hits">Хиты чата</a></nav>
+    <button class="outline" id="story-open">Смотреть сторис <span>↗</span></button>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-top"><span class="eyebrow"><i></i> ЛИЧНЫЕ ИТОГИ ПЕРЕПИСКИ</span><span class="edition">МАРТИН × ЖИНЬКА ❤️</span></div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="kicker">Этот год звучал как вы.</p>
+          <h1>Не просто<br>чат.<br><span>Ваш 2026.</span></h1>
+          <p class="hero-description">Любовь на репите. Разговоры до ночи.<br>И ещё 96 тысяч причин не выключать уведомления.</p>
+          <button class="primary" id="start">Включить воспоминания <span>▶</span></button>
+          <p class="small muted">31 марта — 30 декабря · только ваша история</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="floating-note note-a">люблю</span><span class="floating-note note-b">ещё 5 минут?</span>
+          <div class="disc"><div class="disc-grooves"></div><div class="disc-label"><span>НАШ ГЛАВНЫЙ</span><strong>хит —<br>это мы.</strong><span>STEREO / 2026</span><div class="disc-hole"></div></div></div>
+          <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+          <div class="now-playing"><div class="equalizer"><i></i><i></i><i></i><i></i></div><div><b>Мартин & Жинька</b><span>Альбом длиною в год</span></div><span class="heart">♥</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>НЕЙРОСЕТЬ ПОСЧИТАЛА. ВЫ — ПРОЖИЛИ.</span><a href="#numbers">Листай свою историю ↓</a><span>01 / 06</span></div>
+    </section>
+
+    <section class="section" id="numbers">
+      <div class="section-heading"><div><p class="eyebrow">01 / ГРОМКОСТЬ ОБЩЕНИЯ</p><h2>Вы явно не<br>«редко заходите».</h2></div><p>Если бы каждое сообщение было треком,<br>этот альбом никто бы не дослушал за вечер.</p></div>
+      <div class="stats-grid">
+        <article class="stat lime"><div class="card-top"><span>СООБЩЕНИЙ ВДВОЁМ</span><span>↗</span></div><strong class="huge" data-count="total">96 416</strong><p>Это уже не переписка.<br>Это совместное собрание сочинений.</p><div class="tiny-wave" aria-hidden="true"></div></article>
+        <article class="stat purple"><div class="card-top"><span>ДНЕЙ НА СВЯЗИ</span><span>✳</span></div><strong class="huge" data-count="activeDays">263</strong><p>из <span id="calendar-days">275</span> дней в экспорте.<br>Уведомления стали родными.</p><div class="day-dots" aria-hidden="true"></div></article>
+        <article class="stat dark-card"><div class="card-top"><span>ЛУЧШАЯ СЕРИЯ</span><span>🔥</span></div><strong class="huge"><span data-count="streak.days">88</span><small>дней</small></strong><p>переписки без единого пропуска.<br>31 марта — 26 июня. Вот это стабильность.</p><div class="streak-line" aria-hidden="true"><span></span></div></article>
+      </div>
+      <div class="duet"><div><p class="eyebrow">ДУЭТ, А НЕ СОЛЬНЫЙ КОНЦЕРТ</p><h3>Оба у микрофона.</h3><p id="duet-description"></p></div><div class="duet-visual"><div class="duet-labels"><span>Мартин <b id="martin-total"></b></span><span>Жинька <b id="partner-total"></b></span></div><div class="duet-bar"><span id="martin-share"></span></div><p class="small muted">Все сообщения, включая медиа и отправку через ботов</p></div></div>
+    </section>
+
+    <section class="section rhythm" id="rhythm">
+      <div class="section-heading"><div><p class="eyebrow">02 / ВАШ ВНУТРЕННИЙ ПРАЙМ-ТАЙМ</p><h2>Сон? Не слышали.<br><span class="purple-text">Зато друг друга — да.</span></h2></div><div class="view-toggle" role="group" aria-label="График активности"><button data-view="hours" aria-pressed="true">По часам</button><button data-view="months" aria-pressed="false">По месяцам</button></div></div>
+      <div class="chart-panel"><div class="chart-summary"><div><strong id="chart-big">23:00</strong><p id="chart-sub">ваш самый разговорчивый час</p></div><p id="chart-joke">Пока мир ставил телефон на зарядку,<br>вы ставили отношения на репит.</p></div><div class="chart" id="chart" aria-label="Количество сообщений по часам"></div><p class="chart-detail" id="chart-detail" aria-live="polite">Нажмите на столбик — узнайте точное число сообщений.</p></div>
+      <div class="record-strip"><span class="record-icon">↗</span><p><b>13 апреля — день, когда чат не замолкал.</b><br><span class="muted">2 757 сообщений за сутки. Клавиатура просила отпуск.</span></p><strong>2 757<span>сообщений / день</span></strong></div>
+    </section>
+
+    <section class="section" id="hits">
+      <div class="section-heading"><div><p class="eyebrow">03 / ЛИЧНЫЙ ЧАРТ</p><h2>Слова, которые<br>вы знали наизусть.</h2></div><div class="view-toggle" role="group" aria-label="Чьи слова"><button data-person="martin" aria-pressed="true">Мартин</button><button data-person="partner" aria-pressed="false">Жинька</button></div></div>
+      <div class="hits-grid"><div class="track-list" id="tracks"></div><article class="love-card"><span class="eyebrow">ГЛАВНЫЙ ХИТ ДУЭТА</span><div class="love-shape" aria-hidden="true">♥</div><h3>«Люблю»</h3><strong id="love-total">1 654</strong><p>раз в ваших сообщениях.<br>И ни одного «пропустить трек».</p><div class="love-split" id="love-split"></div></article></div>
+      <div class="emoji-strip"><div><p class="eyebrow">ЭМОЦИЯ НА РЕПИТЕ</p><h3>Серьёзные люди.<br>Несерьёзные сообщения.</h3></div><div id="emoji-list"></div></div>
+    </section>
+
+    <section class="section" id="memories">
+      <div class="section-heading"><div><p class="eyebrow">04 / СКРЫТЫЙ ТРЕК</p><h2>У каждой истории<br>есть первое «привет».</h2></div><span class="date-stamp">31.03.2026<br>10:14 · GMT+03</span></div>
+      <div class="memory-card"><div class="memory-decoration" aria-hidden="true">“</div><p class="eyebrow">МАРТИН · ПЕРВОЕ СООБЩЕНИЕ В ЭКСПОРТЕ</p><blockquote>Привет ! Как настроение ?)<br>выспалась ?☺️</blockquote><p class="muted">Началось с заботы о сне.<br>Закончилось пиком переписки в 23:00. Сюжетный поворот.</p><a href="../messages.html#message269549" target="_blank" rel="noopener">Открыть оригинал ↗</a></div>
+      <div class="media-grid"><article><span>◉</span><strong id="photos"></strong><p>фото в переписке</p></article><article><span>▶</span><strong id="videos"></strong><p>видеосообщений и видео*</p></article><article><span>≋</span><strong id="voices"></strong><p>голосовых сообщений</p></article></div><p class="small muted">*По типам вложений Telegram; видео и видеосообщения отдельно не разделялись. Содержимое медиа не анализировалось.</p>
+    </section>
+
+    <section class="finale section" id="finale"><p class="eyebrow">05 / ВМЕСТО ПОСЛЕДНЕГО ТРЕКА</p><h2>Самый важный итог —<br>вы были <span>на связи.</span></h2><p>Не все дни измеряются сообщениями.<br>Но эти точно хочется сохранить.</p><div class="final-actions"><button class="primary" id="save-card">Сохранить карточку ↓</button><button class="outline" id="replay">Ещё раз? ↺</button></div><p class="small muted" id="save-status" aria-live="polite">Карточка без цитат и имён — для вас, а не для всего интернета.</p><div class="final-star" aria-hidden="true">✳</div></section>
+  </main>
+  <dialog id="method-dialog"><button class="dialog-close" data-close="method-dialog" aria-label="Закрыть">×</button><p class="eyebrow">БЕЗ МАГИИ. ПОЧТИ.</p><h2>Откуда цифры</h2><div id="method-body"></div></dialog>
+  <dialog id="story-dialog"><div class="story-progress" id="story-progress"></div><button class="dialog-close" data-close="story-dialog" aria-label="Закрыть истории">×</button><div id="story-content" aria-live="polite"></div><div class="story-controls"><button id="story-prev" aria-label="Предыдущая история">←</button><span id="story-number"></span><button id="story-next" aria-label="Следующая история">→</button></div></dialog>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</body>
+</html>
