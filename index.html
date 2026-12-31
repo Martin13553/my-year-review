@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#141414">
+  <meta name="theme-color" content="#080b1b">
   <title>На одной волне — ваши итоги 2026</title>
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
@@ -13,28 +13,57 @@
   <header class="header">
     <a class="brand" href="#home" aria-label="На главную"><span class="brand-mark">✳</span><span>на одной<br><b>волне</b></span></a>
     <nav aria-label="Разделы"><a href="#numbers">В цифрах</a><a href="#rhythm">Ваш ритм</a><a href="#hits">Хиты чата</a></nav>
-    <button class="outline" id="story-open">Смотреть сторис <span>↗</span></button>
+    <div class="header-actions"><button class="motion-toggle" id="motion-toggle" aria-pressed="false" aria-label="Отключить декоративные эффекты">✳ <span>Эффекты вкл.</span></button><button class="outline" id="story-open">Смотреть сторис <span>↗</span></button></div>
   </header>
   <main>
     <section class="hero" id="home">
-      <div class="hero-top"><span class="eyebrow"><i></i> ЛИЧНЫЕ ИТОГИ ПЕРЕПИСКИ</span><span class="edition">МАРТИН × ЖИНЬКА ❤️</span></div>
+      <div class="hero-top"><span class="eyebrow"><i></i> ЛИЧНАЯ ЧАСТОТА / 2026</span><span class="edition">МАРТИН × ЮЛИЯ ❤️</span></div>
       <div class="hero-main">
         <div class="hero-copy">
-          <p class="kicker">Этот год звучал как вы.</p>
-          <h1>Не просто<br>чат.<br><span>Ваш 2026.</span></h1>
+          <p class="kicker"><span></span> Два человека. Одна частота.</p>
+          <h1><span class="title-line">На одной</span><span class="title-line title-italic">волне.</span><span class="title-year">Весь 2026.</span></h1>
           <p class="hero-description">Любовь на репите. Разговоры до ночи.<br>И ещё 96 тысяч причин не выключать уведомления.</p>
-          <button class="primary" id="start">Включить воспоминания <span>▶</span></button>
+          <button class="primary" id="start">Прожить ещё раз <span>↗</span></button>
           <p class="small muted">31 марта — 30 декабря · только ваша история</p>
         </div>
         <div class="hero-art" aria-hidden="true">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="art-year">26</span><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
           <span class="floating-note note-a">люблю</span><span class="floating-note note-b">ещё 5 минут?</span>
           <div class="disc"><div class="disc-grooves"></div><div class="disc-label"><span>НАШ ГЛАВНЫЙ</span><strong>хит —<br>это мы.</strong><span>STEREO / 2026</span><div class="disc-hole"></div></div></div>
-          <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
-          <div class="now-playing"><div class="equalizer"><i></i><i></i><i></i><i></i></div><div><b>Мартин & Жинька</b><span>Альбом длиною в год</span></div><span class="heart">♥</span></div>
+          <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span><span class="art-caption">SIDE A — НАШ ГОД<br>33⅓ RPM / БЕЗ ПАУЗ</span>
+          <div class="now-playing"><div class="equalizer"><i></i><i></i><i></i><i></i></div><div><b>Мартин & Юлия</b><span>Альбом длиною в год</span></div><span class="heart">♥</span></div>
         </div>
       </div>
-      <div class="hero-bottom"><span>НЕЙРОСЕТЬ ПОСЧИТАЛА. ВЫ — ПРОЖИЛИ.</span><a href="#numbers">Листай свою историю ↓</a><span>01 / 06</span></div>
+      <div class="hero-bottom"><span>НЕЙРОСЕТЬ ПОСЧИТАЛА. ВЫ — ПРОЖИЛИ.</span><a href="#numbers"><span class="scroll-arrow">↓</span> Листай свою историю</a><span>01 — 06</span></div>
+    </section>
+    <div class="signal-band" aria-hidden="true"><span>ЛЮБОВЬ НА РЕПИТЕ</span><span>✳</span><span>96 416 СООБЩЕНИЙ</span><span>✳</span><span>ОДНА ЧАСТОТА</span><span>✳</span><span>ВАШ 2026</span></div>
+
+    <section class="section love-forest" id="love-tree" aria-labelledby="tree-title">
+      <div class="love-forest-panel">
+        <div class="tree-copy">
+          <p class="eyebrow">БОНУС-ТРЕК / ЛЮБОВЬ БЕЗ ПЕРЕВОДЧИКА</p>
+          <h2 id="tree-title">Разные языки.<br><span>Одно чувство.</span></h2>
+          <p class="tree-intro">Ваше главное слово выросло в целую ёлку.<br>Каждая веточка — ещё один способ сказать самое важное.</p>
+          <div class="tree-translation" aria-live="polite" aria-atomic="true">
+            <span class="tree-language" id="tree-language">РУССКИЙ · 01 / 12</span>
+            <p class="tree-phrase" id="tree-phrase" lang="ru">Я люблю тебя</p>
+            <span class="tree-meaning">«Я люблю тебя»</span>
+          </div>
+          <button class="outline" id="tree-next">Ещё одно признание <span>↗</span></button>
+          <p class="small muted">Нажмите на веточку, чтобы выбрать язык.<br>Художественная вставка, не цитаты из переписки.</p>
+        </div>
+        <div class="word-tree-stage">
+          <span class="tree-halo" aria-hidden="true"></span>
+          <span class="tree-snow snow-one" aria-hidden="true">✧</span>
+          <span class="tree-snow snow-two" aria-hidden="true">✦</span>
+          <span class="tree-snow snow-three" aria-hidden="true">·</span>
+          <span class="word-tree-star" aria-hidden="true">✦</span>
+          <div class="word-tree" id="tree-branches" role="group" aria-label="Ёлка признаний: выберите язык"></div>
+          <div class="tree-trunk" aria-hidden="true"><span>♥</span></div>
+          <div class="tree-ground" aria-hidden="true"></div>
+          <p class="tree-footnote">12 ЯЗЫКОВ · БЕСКОНЕЧНОЕ ЧУВСТВО</p>
+        </div>
+      </div>
     </section>
 
     <section class="section" id="numbers">
@@ -65,7 +94,7 @@
       <div class="media-grid"><article><span>◉</span><strong id="photos"></strong><p>фото в переписке</p></article><article><span>▶</span><strong id="videos"></strong><p>видеосообщений и видео*</p></article><article><span>≋</span><strong id="voices"></strong><p>голосовых сообщений</p></article></div><p class="small muted">*По типам вложений Telegram; видео и видеосообщения отдельно не разделялись. Содержимое медиа не анализировалось.</p>
     </section>
 
-    <section class="finale section" id="finale"><p class="eyebrow">05 / ВМЕСТО ПОСЛЕДНЕГО ТРЕКА</p><h2>Самый важный итог —<br>вы были <span>на связи.</span></h2><p>Не все дни измеряются сообщениями.<br>Но эти точно хочется сохранить.</p><div class="final-actions"><button class="primary" id="save-card">Сохранить карточку ↓</button><button class="outline" id="replay">Ещё раз? ↺</button></div><p class="small muted" id="save-status" aria-live="polite">Карточка без цитат и имён — для вас, а не для всего интернета.</p><div class="final-star" aria-hidden="true">✳</div></section>
+    <section class="finale section" id="finale"><p class="eyebrow">05 / ВМЕСТО ПОСЛЕДНЕГО ТРЕКА</p><h2>Самый важный итог —<br>вы были <span>на связи.</span></h2><p>Не все дни измеряются сообщениями.<br>Но эти точно хочется сохранить.</p><div class="final-actions"><button class="primary" id="save-card">Сохранить карточку ↓</button><button class="outline" id="replay">Ещё раз? ↺</button><button class="outline" id="fireworks-replay">Ещё салют ✦</button></div><p class="small muted" id="save-status" aria-live="polite">Карточка без цитат и имён — для вас, а не для всего интернета.</p><div class="final-star" aria-hidden="true">✳</div></section>
   </main>
   <dialog id="method-dialog"><button class="dialog-close" data-close="method-dialog" aria-label="Закрыть">×</button><p class="eyebrow">БЕЗ МАГИИ. ПОЧТИ.</p><h2>Откуда цифры</h2><div id="method-body"></div></dialog>
   <dialog id="story-dialog"><div class="story-progress" id="story-progress"></div><button class="dialog-close" data-close="story-dialog" aria-label="Закрыть истории">×</button><div id="story-content" aria-live="polite"></div><div class="story-controls"><button id="story-prev" aria-label="Предыдущая история">←</button><span id="story-number"></span><button id="story-next" aria-label="Следующая история">→</button></div></dialog>
